@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SentientAGI Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Particle Background -->
+  <div id="particles-js"></div>
+
+  <div class="container">
+    <header>
+      <!-- Replace mylogo.png with your own logo file -->
+      <img src="assets/logo.png" alt="Sentient Quiz" class="logo" />
+
+
+      <h1 class="title">SentientAGI Quiz</h1>
+      <p class="subtitle">Making Open Source AI Win </p>
+    </header>
+
+    <main id="quiz-box" class="quiz-box">
+      <h2 id="question">Loading...</h2>
+      <div id="options" class="options"></div>
+      <p id="progress" class="progress"></p>
+    </main>
+
+    <div id="result" class="result hidden"></div>
+
+        <!-- Footer credit -->
+    <footer class="footer">
+      <p>Made with ❤️ by 
+        <b>
+          <a href="https://x.com/zarvxbt" target="_blank" class="zarv-link">Zarv</a>
+        </b>
+      </p>
+    </footer>
+
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <script src="quiz.js"></script>
+  <script>
+    particlesJS.load("particles-js", "particles.json", function() {
+      console.log("Particles.js loaded!");
+    });
+  </script>
+</body>
+</html>
